@@ -70,5 +70,17 @@
   "stock": 25,
   "desc": "Heavy duty kadhai",
   "rating": 4.7
+ },
+ {
+  "id": 7,
+  "name": "0.75mm Havells Wire",
+  "price": 999,
+  "mrp": 1299,
+  "emoji": "📦",
+  "image": "images/p7-1795866309973.jpg",
+  "category": "Electronic",
+  "stock": 100,
+  "desc": "Fire Proof",
+  "rating": 4
  }
 ]
