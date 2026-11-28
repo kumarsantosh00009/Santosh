@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "name": "Cotton Kurta",
+  "price": 499,
+  "mrp": 999,
+  "emoji": "👕",
+  "image": "",
+  "category": "Kapde",
+  "stock": 50,
+  "desc": "Premium cotton kurta",
+  "rating": 4.5
+ },
+ {
+  "id": 2,
+  "name": "Smart Watch",
+  "price": 1299,
+  "mrp": 2999,
+  "emoji": "⌚",
+  "image": "",
+  "category": "Electronics",
+  "stock": 30,
+  "desc": "Stylish smartwatch",
+  "rating": 4.3
+ },
+ {
+  "id": 3,
+  "name": "Running Shoes",
+  "price": 899,
+  "mrp": 1799,
+  "emoji": "👟",
+  "image": "",
+  "category": "Footwear",
+  "stock": 45,
+  "desc": "Comfortable running shoes",
+  "rating": 4.6
+ },
+ {
+  "id": 4,
+  "name": "Steel Tiffin Box",
+  "price": 349,
+  "mrp": 599,
+  "emoji": "🍱",
+  "image": "",
+  "category": "Kitchen",
+  "stock": 80,
+  "desc": "Leakproof 3-layer tiffin",
+  "rating": 4.4
+ },
+ {
+  "id": 5,
+  "name": "Mobile Cover",
+  "price": 149,
+  "mrp": 299,
+  "emoji": "📱",
+  "image": "",
+  "category": "Electronics",
+  "stock": 200,
+  "desc": "Durable mobile cover",
+  "rating": 4.2
+ },
+ {
+  "id": 6,
+  "name": "Kadhai Set",
+  "price": 799,
+  "mrp": 1500,
+  "emoji": "🥘",
+  "image": "",
+  "category": "Kitchen",
+  "stock": 25,
+  "desc": "Heavy duty kadhai",
+  "rating": 4.7
+ }
+]
